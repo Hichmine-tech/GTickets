@@ -16,7 +16,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
   $entiteAdministrative = $_POST['entiteAdministrative'];
 
   // Vérifier si l'email est déjà utilisé
-  $stmt = $pdo->prepare("SELECT COUNT(*) FROM Utilisateur WHERE Email = :email");
+  $stmt = $pdo->prepare("SELECT COUNT(*) FROM utilisateur WHERE Email = :email");
   $stmt->execute(['email' => $email]);
   $emailExists = $stmt->fetchColumn();
 
@@ -35,7 +35,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
   $hashedPassword = password_hash($password, PASSWORD_BCRYPT);
 
   // Insérer l'utilisateur dans la base de données
-  $stmt = $pdo->prepare("INSERT INTO Utilisateur (Nom, Prénom, Email, Motdepasse,Telephone, EntitéAdministrative)
+  $stmt = $pdo->prepare("INSERT INTO utilisateur (Nom, Prénom, Email, Motdepasse,Telephone, EntitéAdministrative)
         VALUES (:nom, :prenom, :email, :motdepasse,:telephone, :entiteAdministrative)
     ");
 

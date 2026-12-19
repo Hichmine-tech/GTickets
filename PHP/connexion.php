@@ -9,8 +9,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     $password = $_POST['motdepasse'];
 
     // Requête pour vérifier les informations de l'utilisateur
-    $stmt = $pdo->prepare("SELECT * FROM Utilisateur WHERE Email = :email");
-    // $stmt->bindParam(':email', $email);
+$stmt = $pdo->prepare("SELECT * FROM utilisateur WHERE Email = :email");    // $stmt->bindParam(':email', $email);
     $stmt->execute(['email' => $email]);
     $user = $stmt->fetch(PDO::FETCH_ASSOC);
 
