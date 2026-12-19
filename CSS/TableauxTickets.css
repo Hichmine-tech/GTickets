@@ -1,0 +1,111 @@
+h2 {
+    /* color: #007bff; */
+    margin-bottom: 15px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 25px;
+}
+
+th,
+td {
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+    text-align: left;
+}
+
+thead {
+    background-color: #e9ecef;
+}
+
+tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+button {
+    padding: 5px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.edit {
+    background-color: #ffc107;
+    color: white;
+    border-radius: 5px;
+    padding: 5px 10px;
+    border: none;
+}
+
+.delete {
+    background-color: #dc3545;
+    color: white;
+    border-radius: 5px;
+    padding: 5px 10px;
+    border: none;
+}
+.view{
+    background-color: #28a745;
+    color: white;
+    border-radius: 5px;
+    padding: 5px 10px;
+    border: none;
+}
+/* ____ */
+.assign {
+    background-color: #28a745;
+    color: white;
+    border-radius: 5px;
+    padding: 5px 10px;
+    border: none;
+    cursor: pointer;
+}
+
+.add-user-btn {
+    background-color: #218838;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    text-decoration: none;
+    display: inline-block;
+  }
+  .pagination {
+    text-align: center;
+    margin-top: 20px;
+  }
+
+  .pagination a {
+    padding: 7px 5px;
+    margin: 5px;
+    border: 1px solid #ddd;
+    text-decoration: none;
+    color: #333;
+    border-radius: 5px;
+  }
+
+  .pagination a:hover {
+    background-color: rgb(227, 227, 227);
+  }
+
+  .pagination span {
+    padding: 10px;
+    font-weight: bold;
+  }
+  
+  select {
+    outline: none;
+    width: 100%;
+    padding: 10px;
+    color: #495057;
+  }
+
+  .close {
+    color: #fff ;
+    background-color: red;
+    border: none;
+  }

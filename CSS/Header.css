@@ -1,0 +1,83 @@
+.header {
+  width: 100%;
+  height: 60px;
+  background: linear-gradient(135deg, #60a0e9, #225e90);
+  color: white;
+  padding: 5px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+}
+
+.toggle-btn {
+  background: none;
+  border-radius: 10px;
+  border: none;
+  color: white;
+  font-size: 20px;
+  cursor: pointer;
+  margin-left: 10px;
+}
+
+.toggle-btn:hover {
+  color: #a2a2a2;
+}
+
+.header h1 {
+  margin: 0;
+  font-size: 25px;
+  padding: 10px;
+  text-align: center;
+}
+
+.header-content {
+  display: flex;
+  justify-content: right;
+}
+.header .user-info {
+  font-size: 14px;
+  margin-right: 10px;
+  display: flex;
+  justify-content: left;
+  position: relative;
+  right: 60px;
+  cursor: pointer;
+}
+/* _____mery____ */
+.dropdown-user-info {
+  /* width: 200px; */
+  display: none;
+  position: fixed;
+  top: 60px;
+  right: 10px;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+  opacity: 0;
+  transform: translateY(-10px);
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.dropdown-user-info a {
+  display: block;
+  padding: 10px;
+  text-decoration: none;
+  color: black;
+  border-bottom: 1px solid #ddd;
+  width: 170px;
+}
+.dropdown-user-info a:last-child {
+  border-bottom: none;
+}
+.dropdown-user-info a:hover {
+  background: #f0f0f0;
+}
+i{
+  padding: 0px 10px;
+}
+

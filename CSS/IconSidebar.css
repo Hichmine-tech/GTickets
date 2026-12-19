@@ -1,0 +1,60 @@
+  .sidebaricone {
+    width: 50px;
+    padding: 20px;
+    background: #f9f9f9;
+    position: fixed;
+    top: 70px; /* Alignement avec le header */
+    left: 0;
+    height: calc(100vh - 70px);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-shadow: 2px 0 5px rgba(0, 0, 0, 0.1);
+    z-index: 1001;
+  }
+  
+  .sidebaricone ul {
+    list-style-type: none;
+    padding: 0;
+  }
+  
+  .sidebaricone a {
+    text-decoration: none;
+    color: #333;
+    display: block;
+    padding: 10px;
+  }
+  
+  .sidebaricone a:hover {
+    background-color: #f1f1f1;
+  }
+  
+  .new-ticket-btn {
+    width: 100%;
+    padding: 10px;
+    background-color: #218838;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+  }
+  
+  #add {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .search-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .sidebar.hide ~ .container {
+    margin-left: 50px;
+  }

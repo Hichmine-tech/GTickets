@@ -1,0 +1,36 @@
+body {
+  background-color: #f8f9fa;
+}
+
+.content {
+  display: flex;
+  width: 100%;
+  margin-top: 50px;
+  overflow-x: auto; /* Active un défilement horizontal si nécessaire */
+}
+
+.container {
+  width: 100%;
+  margin-top: 30px;
+  height: 100%;
+  background-color: #fff;
+  padding: 30px 10px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  margin-left: 220px; /*Décalage pour la sidebar*/
+  transition: margin-left 0.3s ease-in-out;
+  overflow-x: auto; /* Permet de faire défiler horizontalement si nécessaire */
+}
+
+.sidebar.hidden+.container {
+  width: 100%;
+  /* La table prend toute la largeur si la sidebar est masquée */
+}
+
+#icon-sidebar-container {
+  display: none;
+}
+
+.hidden {
+  display: none;
+}
